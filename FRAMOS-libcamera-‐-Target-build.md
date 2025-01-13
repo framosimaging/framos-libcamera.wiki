@@ -32,4 +32,4 @@ For more details or the manual build process, you can refer to [Raspberry Pi - B
     rpicam-hello --timeout 0
     ```
 
-5. Read [Short libcamera and rpicam-apps guide]()
+5. Read [Short libcamera and rpicam-apps guide](https://github.com/framosimaging/framos-libcamera/wiki/FRAMOS-libcamera-and-rpicam%E2%80%90apps-short-guide)

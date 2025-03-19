@@ -7,6 +7,12 @@ For more details or the manual build process, you can refer to [Raspberry Pi - B
 >   - :white_check_mark: Target system with the FRAMOS sensor driver installed
 >   - :white_check_mark: Target system with internet access, required for the automatic installation of dependencies
 #
+
+> [!NOTE]
+> All steps below are to be performed on the Raspberry Pi.
+#
+
+
 1. Clone the Framos git repository to the Home directory on the Raspberry Pi:
     ```
     cd ~

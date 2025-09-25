@@ -50,6 +50,23 @@ Raw images are the images produced directly by the image sensor, before any proc
 rpicam-still --raw --output test.jpg
 ```
 
+**Capture long exposures**
+
+To capture very long exposure images, disable the Automatic Exposure/Gain Control (AEC/AGC) and Auto White Balance (AWB). These algorithms will otherwise force the user to wait for a number of frames while they converge.
+
+To disable these algorithms, supply explicit values for gain and AWB. Because long exposures take plenty of time already, it often makes sense to skip the preview phase entirely with the [immediate](https://www.raspberrypi.com/documentation/computers/camera_software.html#immediate) option.
+
+First set FPS to minimum value:
+ ```
+v4l-ctl -d /dev/v4l-subdev<n> -c frame_rate=1000000
+ ```
+`<n>` - number of a sub-device (camera)
+
+Use rpicam-still and set shuttter time to 1000000 for 1 secon exposure time:
+ ```
+rpicam-still -o long_exp.jpg --shutter 1000000 --gain 1 --immediate
+ ```
+
 ## rpicam-vid
 
 rpicam-vid helps you capture video on Raspberry Pi devices. rpicam-vid displays a preview window and writes an encoded bitstream to the specified output.

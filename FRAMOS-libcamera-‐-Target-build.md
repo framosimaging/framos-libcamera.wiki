@@ -21,10 +21,10 @@ For more details or the manual build process, you can refer to [Raspberry Pi - B
     ```
 2. Checkout to correct "framos-libcamera branch" for the desired Raspberry Pi OS.
         
-    - **Example:** For Raspberry Pi OS (64-bit) 2024-11-19 checkout to the framos-libcamera branch framos_v0.3.2+rpt20240927
+    - **Example:** For Raspberry Pi OS (64-bit) 2025-11-24 checkout to the framos-libcamera branch framos_v0.5.2+rpt20250903
         ```
         cd ~/framos-libcamera
-        git checkout framos_v0.3.2+rpt20240927
+        git checkout framos_v0.5.2+rpt20250903
         ```
     - "framos-libcamera branch" for desired Raspberry Pi OS can be found at [Supported Raspberry Pi OS versions and Framos libcamera branch compatibility](https://github.com/framosimaging/framos-libcamera#supported-raspberry-pi-os-versions-and-framos-libcamera-branch-compatibility)
     
